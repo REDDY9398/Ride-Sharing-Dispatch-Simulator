@@ -22,3 +22,10 @@ This project simulates a **ride-sharing system** where:
 1. Clone this repository:
    ```bash
    git clone https://github.com/YourUsername/ride-sharing-simulator.git
+
+
+## 🚀 Demo Screenshot
+
+Here is the output of the Ride-Sharing Dispatch Simulator:
+
+![Simulator Output](screenshots/output.png)
